@@ -1,2 +1,2 @@
 # stefanoscloud
-You can contact me at https://stefanos.cloud
+You can contact me at https://stefanoscloud.si
